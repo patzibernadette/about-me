@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+</head>
+<body>
+    <nav>
+        <a href="./index.html">Back</a>
+    </nav>
+    <h1>Contact Me</h1>
+    <p>Have something you need to share with me.Please dont hesitate to reach out.
+    </p>
+
+    <form action="#">
+        <div>
+           <label for="name">Name</label>
+           <input type="text"name="name" id="name"/>
+        </div>
+        <div>
+         <label for="email">Email Address</label>
+         <input type="email" name="email" id="email"/>  
+        </div>
+        <div>
+            <label for="Urgency">Urgency</label>
+            <select id="urgency" name="urgency">
+                <option value="0">Low</option>
+                <option value="5">Medium</option>
+                <option value="10">HELP NOW!</option>
+            </select>
+        </div>
+        <div>
+            <label for="message">Message</label>
+            <textarea name="message" id="message"></textarea>
+        </div>
+        <input type="submit" value="send"/>
+        <button>A different One</button>
+    </form>
+</body>
+</html>

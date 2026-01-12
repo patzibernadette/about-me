@@ -1,0 +1,20 @@
+body{
+    font-size: 18px;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+    background-color: #36151e;
+    height: 3.25em;
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav a {
+   /* color: #7b6d8d;*/
+   color: #a5c4d4;
+   text-decoration: none;
+}
+nav a:hover{
+    color: #7b6d8d;
+}
